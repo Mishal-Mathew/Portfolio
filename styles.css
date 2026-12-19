@@ -1,5 +1,6 @@
 body{
     font-size:16px;
+    text-align: center;
 }
 .Name{
     color: rgb(141, 22, 22);
@@ -13,4 +14,20 @@ text-align: center;
 .hobbies{
     color:rgb(24, 137, 137);
     font-size: 18px;   
+}
+.hobbies b{
+    font-size: 24px;
+    text-decoration: underline;
+}
+.hobbies a{
+    font-size: 22px;
+}
+ul{
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    list-style-position: inside;
+    padding-left: 0;
+    font-size:22px
 }
